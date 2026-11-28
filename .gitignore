@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Local databases and generated files
+*.db
+*.sqlite3
+chroma_db/
+.chroma/
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Uploaded study materials
+backend/storage/
